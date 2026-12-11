@@ -4,8 +4,8 @@ public class ArchivioIniziale{
     ArchivioIniziale(){
         lottoIniziale[0] = new Auto("ID27eQ", "Honda", 2026, 50, 5);
         lottoIniziale[1] = new Auto("KWw23p", "Ford", 2026, 60, 5);
-        lottoIniziale[2] = new Furgone("ILl323", "Mercedes", 2026, 100, 950);
-        lottoIniziale[3] = new Furgone("lSK22k", "Fiat", 2026, 90, 650);
+        lottoIniziale[2] = new Furgone("ILl323", "Mercedes", 2026, 100, 1050);
+        lottoIniziale[3] = new Furgone("lSK22k", "Fiat", 2026, 90, 999);
     }
 
     public Veicolo[] getLottoIniziale(){
