@@ -22,6 +22,7 @@ public class GestoreFlotta{
         }else{
             flottaDinamica.add(v);
             registroTarghe.put(v.getTarga(), v);
+            return false;
         }
     }
 
@@ -35,9 +36,9 @@ public class GestoreFlotta{
 
     public ArrayList<Furgone> filtraFurgoniCapienti(double pesoMinimo){
         ArrayList<Furgone> furgoniCapienti = new ArrayList<Furgone>();
-        for(Veicolo v : flottaDInamica){
+        for(Veicolo v : flottaDinamica){
             if(v instanceof Furgone && ((Furgone) v).getCapacitaCaricoKg() >= pesoMinimo){
-                furgoniCapienti.add(v);
+                furgoniCapienti.add((Furgone)v);
             }
         }
         return furgoniCapienti;
