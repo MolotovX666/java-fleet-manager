@@ -6,6 +6,10 @@ public class Auto extends Veicolo{
         this.numeroPosti = numeroPosti;
     }
 
+    public int getNumeroPosti(){
+        return numeroPosti;
+    }
+
     @Override
     public double calcolaCostoNoleggio(int giorni) {
         if(numeroPosti > 5){

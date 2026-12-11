@@ -6,6 +6,10 @@ public class Furgone extends Veicolo{
         this.capacitaCaricoKg = capacitaCaricoKg;
     }
 
+    public double getCapacitaCaricoKg(){
+        return capacitaCaricoKg;
+    }
+
     @Override 
     public double calcolaCostoNoleggio(int giorni){
         return super.calcolaCostoNoleggio(giorni) + (0.05 * capacitaCaricoKg);
