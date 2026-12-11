@@ -7,8 +7,8 @@ public class Veicolo{
     Veicolo(String targa, String marca, int annoImmatricolazione, double costoGiornaliero){
         this.targa = targa;
         this.marca = marca;
-        this.annoIMmatricolazione = annoImmatricolazione;
-        this.costroGiornaliero = costoGiornaliero;
+        this.annoImmatricolazione = annoImmatricolazione;
+        this.costoGiornaliero = costoGiornaliero;
     }
 
     String getTarga(){
